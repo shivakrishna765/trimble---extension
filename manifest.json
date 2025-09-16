@@ -1,0 +1,7 @@
+{
+  "id": "rod-connectivity-extension",
+  "name": "Rod Connectivity Extension",
+  "version": "1.0.0",
+  "description": "Highlights rods and beams connected to a selected rod.",
+  "entry": "index.html"
+}
